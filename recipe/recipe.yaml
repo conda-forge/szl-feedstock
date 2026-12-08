@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.7"
+  version: "0.1.9"
   python_min: "3.10"
 
 package:
@@ -9,8 +9,8 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/41/db/8919bf8fe7f8a1732a079d95adab1281aa18705f5d15f37f4143d52c7522/szl-0.1.7.tar.gz
-  sha256: fcd581fc7ee24e577d18fedda9361fe1e2231bb30233b111a996203b77bf0e9e
+  url: https://files.pythonhosted.org/packages/38/cd/9d6440449c8d6dca9a320f3b2b224c83637cb518fad75d37646a73dfb674/szl-${{ version }}.tar.gz
+  sha256: 015fea321d6bc978d0024fc2d033c5881d5eec7082a223a09122dd6ba125f128
 
 build:
   noarch: python
